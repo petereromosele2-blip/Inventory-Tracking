@@ -1,0 +1,6 @@
+{
+  "name": "Stock Traffic Light",
+  "description": "Warehouse inventory tracker with traffic light reorder status alerts, local storage persistence, and CSV reorder export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
